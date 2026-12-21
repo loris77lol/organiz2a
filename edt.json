@@ -1,5 +1,5 @@
 {
-  "updated_at": "20/12 22:02",
+  "updated_at": "21/12 01:44",
   "period_name": "Semestre 1",
   "official_overall": 16.25,
   "official_averages": {
@@ -222,15 +222,7 @@
       "status": ""
     }
   ],
-  "homework": [
-    {
-      "id": "2026-12-18_ANGLAIS LV1_0",
-      "date": "2026-12-18",
-      "subject": "ANGLAIS LV1",
-      "description": "terminez la rédaction du dialogue et l'apprendre",
-      "done_pronote": false
-    }
-  ],
+  "homework": [],
   "grades": [
     {
       "date": "2026-12-02",
