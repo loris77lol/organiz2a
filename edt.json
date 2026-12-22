@@ -1,5 +1,5 @@
 {
-  "updated_at": "21/12 18:27",
+  "updated_at": "22/12 01:07",
   "period_name": "Semestre 1",
   "official_overall": 16.25,
   "official_averages": {
@@ -218,6 +218,46 @@
       "subject": "ANGLAIS LV1",
       "room": "A315",
       "teacher": "RAYSON K.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-11",
+      "start": "09:05",
+      "end": "10:05",
+      "subject": "AT. PROFESSIONNALIS.",
+      "room": "F001- DEV1",
+      "teacher": "SIMON M.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-11",
+      "start": "10:20",
+      "end": "13:30",
+      "subject": "B1",
+      "room": "F001- DEV1",
+      "teacher": "GILLOT A.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-11",
+      "start": "14:30",
+      "end": "15:30",
+      "subject": "CULTURE GENE.ET EXPR",
+      "room": "A107",
+      "teacher": "BRUHIER A.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-11",
+      "start": "15:40",
+      "end": "16:40",
+      "subject": "ACCOMPAGNEMT. PERSO.",
+      "room": "A107",
+      "teacher": "BRUHIER A.",
       "canceled": false,
       "status": ""
     }
