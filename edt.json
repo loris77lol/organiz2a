@@ -1,5 +1,5 @@
 {
-  "updated_at": "22/12 21:45",
+  "updated_at": "23/12 01:53",
   "period_name": "Semestre 1",
   "official_overall": 16.25,
   "official_averages": {
@@ -258,6 +258,46 @@
       "subject": "ACCOMPAGNEMT. PERSO.",
       "room": "A107",
       "teacher": "BRUHIER A.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-12",
+      "start": "09:05",
+      "end": "12:20",
+      "subject": "B1",
+      "room": "E010- RES1",
+      "teacher": "MARTEL E.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-12",
+      "start": "12:20",
+      "end": "13:30",
+      "subject": "CULT.ECO JUR. MANAG.",
+      "room": "A315",
+      "teacher": "GARRACH B.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-12",
+      "start": "14:30",
+      "end": "16:40",
+      "subject": "B1",
+      "room": "E010- RES1",
+      "teacher": "IZI A.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-12",
+      "start": "16:40",
+      "end": "17:40",
+      "subject": "CULT.ECO JUR. MANAG.",
+      "room": "A318- TDSI",
+      "teacher": "GARRACH B.",
       "canceled": false,
       "status": ""
     }
