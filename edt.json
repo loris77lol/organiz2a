@@ -1,5 +1,5 @@
 {
-  "updated_at": "25/12 21:49",
+  "updated_at": "26/12 01:56",
   "period_name": "Semestre 1",
   "official_overall": 16.25,
   "official_averages": {
@@ -400,6 +400,36 @@
       "teacher": "PHAM A.",
       "canceled": true,
       "status": "Conseil de classe"
+    },
+    {
+      "date": "2027-01-15",
+      "start": "10:20",
+      "end": "13:30",
+      "subject": "CULT.ECO JUR. MANAG.",
+      "room": "A318- TDSI",
+      "teacher": "GARRACH B.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-15",
+      "start": "14:30",
+      "end": "15:30",
+      "subject": "MATHEMATIQUES",
+      "room": "A315",
+      "teacher": "PHAM A.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-15",
+      "start": "15:40",
+      "end": "16:40",
+      "subject": "ANGLAIS LV1",
+      "room": "A315",
+      "teacher": "RAYSON K.",
+      "canceled": false,
+      "status": ""
     }
   ],
   "homework": [],
