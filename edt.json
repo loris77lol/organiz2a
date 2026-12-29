@@ -1,5 +1,5 @@
 {
-  "updated_at": "28/12 20:29",
+  "updated_at": "29/12 03:21",
   "period_name": "Semestre 1",
   "official_overall": 16.25,
   "official_averages": {
@@ -428,6 +428,26 @@
       "subject": "ANGLAIS LV1",
       "room": "A315",
       "teacher": "RAYSON K.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-18",
+      "start": "14:30",
+      "end": "15:30",
+      "subject": "CULTURE GENE.ET EXPR",
+      "room": "A107",
+      "teacher": "BRUHIER A.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-18",
+      "start": "15:40",
+      "end": "16:40",
+      "subject": "ACCOMPAGNEMT. PERSO.",
+      "room": "A107",
+      "teacher": "BRUHIER A.",
       "canceled": false,
       "status": ""
     }
