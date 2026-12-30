@@ -1,5 +1,5 @@
 {
-  "updated_at": "30/12 08:51",
+  "updated_at": "30/12 16:43",
   "period_name": "Semestre 1",
   "official_overall": 16.25,
   "official_averages": {
@@ -38,8 +38,8 @@
       "subject": "CULTURE GENE.ET EXPR",
       "room": "A107",
       "teacher": "BRUHIER A.",
-      "canceled": false,
-      "status": ""
+      "canceled": true,
+      "status": "Prof. absent"
     },
     {
       "date": "2027-01-04",
@@ -48,8 +48,8 @@
       "subject": "ACCOMPAGNEMT. PERSO.",
       "room": "A107",
       "teacher": "BRUHIER A.",
-      "canceled": false,
-      "status": ""
+      "canceled": true,
+      "status": "Prof. absent"
     },
     {
       "date": "2027-01-05",
@@ -108,8 +108,8 @@
       "subject": "CULTURE GENE.ET EXPR",
       "room": "A101",
       "teacher": "BRUHIER A.",
-      "canceled": false,
-      "status": ""
+      "canceled": true,
+      "status": "Prof. absent"
     },
     {
       "date": "2027-01-06",
@@ -128,8 +128,8 @@
       "subject": "CULTURE GENE.ET EXPR",
       "room": "A101",
       "teacher": "BRUHIER A.",
-      "canceled": false,
-      "status": ""
+      "canceled": true,
+      "status": "Prof. absent"
     },
     {
       "date": "2027-01-06",
@@ -248,8 +248,8 @@
       "subject": "CULTURE GENE.ET EXPR",
       "room": "A107",
       "teacher": "BRUHIER A.",
-      "canceled": false,
-      "status": ""
+      "canceled": true,
+      "status": "Prof. absent"
     },
     {
       "date": "2027-01-11",
@@ -258,8 +258,8 @@
       "subject": "ACCOMPAGNEMT. PERSO.",
       "room": "A107",
       "teacher": "BRUHIER A.",
-      "canceled": false,
-      "status": ""
+      "canceled": true,
+      "status": "Prof. absent"
     },
     {
       "date": "2027-01-12",
@@ -318,8 +318,8 @@
       "subject": "CULTURE GENE.ET EXPR",
       "room": "A101",
       "teacher": "BRUHIER A.",
-      "canceled": false,
-      "status": ""
+      "canceled": true,
+      "status": "Prof. absent"
     },
     {
       "date": "2027-01-13",
@@ -338,8 +338,8 @@
       "subject": "CULTURE GENE.ET EXPR",
       "room": "A101",
       "teacher": "BRUHIER A.",
-      "canceled": false,
-      "status": ""
+      "canceled": true,
+      "status": "Prof. absent"
     },
     {
       "date": "2027-01-13",
@@ -438,8 +438,8 @@
       "subject": "CULTURE GENE.ET EXPR",
       "room": "A107",
       "teacher": "BRUHIER A.",
-      "canceled": false,
-      "status": ""
+      "canceled": true,
+      "status": "Prof. absent"
     },
     {
       "date": "2027-01-18",
@@ -448,8 +448,8 @@
       "subject": "ACCOMPAGNEMT. PERSO.",
       "room": "A107",
       "teacher": "BRUHIER A.",
-      "canceled": false,
-      "status": ""
+      "canceled": true,
+      "status": "Prof. absent"
     },
     {
       "date": "2027-01-19",
