@@ -1,14 +1,15 @@
 {
-  "updated_at": "31/12 03:17",
+  "updated_at": "31/12 11:47",
   "period_name": "Semestre 1",
-  "official_overall": 16.25,
+  "official_overall": 16.09,
   "official_averages": {
     "CULT.ECO JUR. MANAG.": 13.15,
     "ANGLAIS LV1": 15.54,
     "CULTURE GENE.ET EXPR": 15.17,
     "B1": 20.0,
     "PARC. CERTIF. COMPL.": 15.0,
-    "MATHEMATIQUES": 18.0
+    "MATHEMATIQUES": 18.0,
+    "AT. PROFESSIONNALIS.": 15.0
   },
   "courses": [
     {
@@ -563,6 +564,18 @@
       "value": null,
       "coefficient": 1.0,
       "is_numeric": false,
+      "is_bonus": false,
+      "is_optionnal": false
+    },
+    {
+      "date": "2026-11-30",
+      "subject": "AT. PROFESSIONNALIS.",
+      "title": "CONTROLE 1b",
+      "display_grade": "15",
+      "out_of": 20.0,
+      "value": 15.0,
+      "coefficient": 1.0,
+      "is_numeric": true,
       "is_bonus": false,
       "is_optionnal": false
     },
