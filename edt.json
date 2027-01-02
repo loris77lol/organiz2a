@@ -1,5 +1,5 @@
 {
-  "updated_at": "01/01 23:03",
+  "updated_at": "02/01 04:15",
   "period_name": "Semestre 1",
   "official_overall": 16.09,
   "official_averages": {
@@ -549,6 +549,36 @@
       "subject": "B3",
       "room": "F001- DEV1",
       "teacher": "GILLOT A.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-22",
+      "start": "10:20",
+      "end": "13:30",
+      "subject": "CULT.ECO JUR. MANAG.",
+      "room": "A318- TDSI",
+      "teacher": "GARRACH B.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-22",
+      "start": "14:30",
+      "end": "15:30",
+      "subject": "MATHEMATIQUES",
+      "room": "A315",
+      "teacher": "PHAM A.",
+      "canceled": false,
+      "status": ""
+    },
+    {
+      "date": "2027-01-22",
+      "start": "15:40",
+      "end": "16:40",
+      "subject": "ANGLAIS LV1",
+      "room": "A315",
+      "teacher": "RAYSON K.",
       "canceled": false,
       "status": ""
     }
